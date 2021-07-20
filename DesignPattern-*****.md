@@ -10,6 +10,7 @@
 
 ### factory method pattern  
 - [팩토리 메서드](https://johngrib.github.io/wiki/factory-method-pattern/)  
+- [헤드퍼스트 정리](https://plposer.tistory.com/19)  
 
 ### abstract factory  
 - [abstract factory pattern](https://victorydntmd.tistory.com/300)  
