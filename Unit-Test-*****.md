@@ -9,8 +9,8 @@
 
 ## JUNIT  
 - [junit시작하기](https://www.nextree.co.kr/p11104/)
-### junit 환경설정  
 
 ## GTest 
+- [gtest 환경설정](https://tech.sangron.com/archives/456)  
 
 ## python unittest
