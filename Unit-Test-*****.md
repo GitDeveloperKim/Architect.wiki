@@ -8,9 +8,9 @@
 - GIVEN-WHEN-THEN
 
 ## JUNIT  
-- [junit시작하기](https://www.nextree.co.kr/p11104/)
+- [eclipse 에서 junit 환경설정](https://www.nextree.co.kr/p11104/)
 
 ## GTest 
-- [gtest 환경설정](https://tech.sangron.com/archives/456)  
+- [visual studio 에서 gtest 환경설정](https://tech.sangron.com/archives/456)  
 
 ## python unittest
