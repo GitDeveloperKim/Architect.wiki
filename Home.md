@@ -1,2 +1,3 @@
 Welcome to the Architect wiki!  
-[c++ 프로젝트 여러개](https://sangdo913.tistory.com/62)
+[c++ 프로젝트 여러개일 때](https://sangdo913.tistory.com/62)
+[쉽게배우는소프트웨어공학-네이버](https://terms.naver.com/list.naver?cid=58528&categoryId=58528&so=st4.asc)
