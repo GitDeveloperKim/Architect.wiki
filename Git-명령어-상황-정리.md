@@ -7,3 +7,7 @@
 - git restore --staged * // 모든 add 파일 복구
 - git restore --staged add1.txt // add1.txt 파일만 복구  
 [reference](https://blog.naver.com/nabiro/222204728193)  
+
+### git reset vs restore  
+- TODO
+
