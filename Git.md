@@ -13,3 +13,9 @@
 ### git reset vs restore  
 - TODO
 
+### git stash 
+- git stash : 내가 수정한 소스를 스택 한켠에 옮겨두어 저장하고 이전 commit 시점으로 돌아간다  
+- git pull : 다시 git 에서 소스를 내려받는다, 나의 로컬을 최신 상태로 만듬  
+- git stash pop : 최신상태에서 스택 한켠에 옮겨두었던 소스를 그 위에 쌓는다, 상태를 HEAD로 변경  
+[reference](https://goddaehee.tistory.com/253)
+
