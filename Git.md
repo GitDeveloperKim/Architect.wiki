@@ -19,3 +19,9 @@
 - git stash pop : 최신상태에서 스택 한켠에 옮겨두었던 소스를 그 위에 쌓는다, 상태를 HEAD로 변경  
 [reference](https://goddaehee.tistory.com/253)
 
+### git 덮어쓰기 
+- git fetch --all 
+- git reset --hard [origin/master, origin/branch_name]  
+[reference](https://taewooblog.tistory.com/150)
+
+
